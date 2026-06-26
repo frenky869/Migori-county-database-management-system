@@ -1,0 +1,2 @@
+CSV Columns: ['CitizenID', 'StreamID', 'SubCounty', 'Amount']
+ETL Failed: ('23000', '[23000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The INSERT statement conflicted with the FOREIGN KEY constraint "FK__Transacti__Citiz__3E52440B". The conflict occurred in database "MigoriCountyDB", table "Citizen.Citizens", column \'CitizenID\'. (547) (SQLExecDirectW); [23000] [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]The statement has been terminated. (3621)')
